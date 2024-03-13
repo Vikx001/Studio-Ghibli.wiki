@@ -23,23 +23,21 @@ holder's details and credit card information.**_ A deadline of March 11th, 2024,
 * **Consequences:** Due to the service interruption and downtime, the website's users experienced a decline in trust. The additional time required to resolve the deployment failure only worsened the situation, leading to a decrease in customer loyalty and ultimately, customer churn. This negative impact on customer satisfaction had a detrimental effect on the website's competitiveness.
 
 ## Root Cause Analysis
-• **Root Cause:** The issue could be due to the same credit card that was previously declined for the AWS Service usage, as well as the project name assigned to the AWS account rather than the individual's name.
-• **Lessons Learned:** Ensure that AWS accounts are created with team members who have not yet been involved in the account creation process. And AWS account name to be given an Individual’s name.
+* **Root Cause:** The issue could be due to the same credit card that was previously declined for the AWS Service usage, as well as the project name assigned to the AWS account rather than the individual's name.
+* **Lessons Learned:** Ensure that AWS accounts are created with team members who have not yet been involved in the account creation process. And AWS account name to be given an Individual’s name.
 
 ## Resolution and Mitigation
 ### Actions Taken to Resolve:
-• **On March 10th, 2024,** one of our team members, [ Binupa ], was tasked with creating an AWS account using [ Aneesh ] credit card 
-details.
-• A new Gmail account was created using an individual name, without specifying a project name.
-• The AWS account was created in the name of the credit card holder, with the correct address provided in this instance.
-• **_So far, we have successfully created EC2 instances and have been able to access them._**
+* **On March 10th, 2024,** one of our team members, [ Binupa ], was tasked with creating an AWS account using [ Aneesh ] credit card details.
+* A new Gmail account was created using an individual name, without specifying a project name.
+* The AWS account was created in the name of the credit card holder, with the correct address provided in this instance.
+* **_So far, we have successfully created EC2 instances and have been able to access them._**
 
 ## Preventive Measures
 ### Recommendations:
-• To prevent potential complications in future deployments, we have proposed a solution of creating AWS accounts in advance for team 
-members who have not yet done so.
-• This proactive measure will enable us to promptly address future requirements, avoid delayed deployments, and maintain customer satisfaction and confidence in our services.
+* To prevent potential complications in future deployments, we have proposed a solution of creating AWS accounts in advance for team members who have not yet done so.
+* This proactive measure will enable us to promptly address future requirements, avoid delayed deployments, and maintain customer satisfaction and confidence in our services.
 
 ## Conclusion
-• Establishing AWS accounts in advance for team members who have yet to do so presents a proactive and preventive solution to potential complications in future deployments. By ensuring that all team members possess their AWS accounts, we aim to streamline the deployment process, reduce the likelihood of delayed deployments, and uphold our dedication to delivering consistent and reliable services to our customer. This proactive action demonstrates our 
+Establishing AWS accounts in advance for team members who have yet to do so presents a proactive and preventive solution to potential complications in future deployments. By ensuring that all team members possess their AWS accounts, we aim to streamline the deployment process, reduce the likelihood of delayed deployments, and uphold our dedication to delivering consistent and reliable services to our customer. This proactive action demonstrates our 
 commitment to maintaining customer satisfaction and confidence in our services while enhancing the efficiency and readiness of our deployment procedures
