@@ -11,7 +11,7 @@
 * **On the same day,** [Sushmitha] created EC2 instances without waiting for 24 hours, allocating non-free services, such as large memory and CPU power, for the formation of a Kubernetes cluster. The creation of a Kubernetes cluster requires three EC2 instances, but she was only able to create two, and AWS did not allow the creation of another EC2 instance with non-free services. Consequently, a Query Request was raised to AWS.
 * **On March 7th, 2024,** access to certain services of the created EC2 instances was still not available.
 * **On March 8th, 2024,** another Query Request was raised by [Neeharica]. However, there was no response from AWS.
-* **On March 9th, 2024,** a 0 bill was generated and deducted from [Neeharica]'s account, but the transaction was rejected due to 
+* **On March 9th, 2024,** a 10$ bill was generated and deducted from [Neeharica]'s account, but the transaction was rejected due to 
 insufficient funds.
 * **Later that day,** [Neeharica] received an email stating that the account had been suspended and required further verification of the account 
 holder's details and credit card information.**_ A deadline of March 11th, 2024, was provided._**
