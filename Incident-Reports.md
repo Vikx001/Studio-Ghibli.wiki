@@ -14,12 +14,12 @@
 * **On March 9th, 2024,** a 10$ bill was generated and deducted from [Neeharica]'s account, but the transaction was rejected due to 
 insufficient funds.
 * **Later that day,** [Neeharica] received an email stating that the account had been suspended and required further verification of the account 
-holder's details and credit card information.**_ A deadline of March 11th, 2024, was provided._**
+holder's details and credit card information.**_A deadline of March 11th, 2024, was provided._**
 * As [Neeharica] had already provided the card details to the previously blocked AWS free tier account for the team, she did not proceed with the verification process to avoid any further complications.
 
 ## Impact
 * **Duration:** The impact duration was 4 days
-* ** Affected Users/Customers:** The Studio-Ghibli team encountered challenges that hindered further progress in the Deployment process.
+* **Affected Users/Customers:** The Studio-Ghibli team encountered challenges that hindered further progress in the Deployment process.
 * **Consequences:** Due to the service interruption and downtime, the website's users experienced a decline in trust. The additional time required to resolve the deployment failure only worsened the situation, leading to a decrease in customer loyalty and ultimately, customer churn. This negative impact on customer satisfaction had a detrimental effect on the website's competitiveness.
 
 ## Root Cause Analysis
