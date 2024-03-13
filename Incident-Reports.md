@@ -3,7 +3,7 @@
 ## Summary
 * **Date and Time:** 09 March 2024
 * **Affected System/Service:** Unable to access AWS services.
-* **Description:** On March 9th, 2024, the AWS services were inaccessible due to an issue with the newly created free-tier account. Despite attempts to resolve the matter by sending emails, the issue was not resolved, and the account was suspended as a result of the inability to pay the initial usage fee of 0 for the EC2 instances. The account holder received an email requesting verification, with a deadline of March 11th, 2024 to comply.
+* **Description:** On March 9th, 2024, the AWS services were inaccessible due to an issue with the newly created free-tier account. Despite attempts to resolve the matter by sending emails, the issue was not resolved, and the account was suspended as a result of the inability to pay the initial usage fee of 10$ for the EC2 instances. The account holder received an email requesting verification, with a deadline of March 11th, 2024 to comply.
 
 ## Details
 ### Sequence of Events:
