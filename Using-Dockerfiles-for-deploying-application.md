@@ -2,6 +2,18 @@ To promote improved organization and cater to our application's various environm
 
 ## Setting up Docker for Local environment:
 
+**Dockerizing Admin Frontend**
+
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-admin-frontend-local .`
+
+`docker run --name studio-ghibil-admin-frontend-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-admin-frontend-local`
+
+**Dockerizing Public Frontend**
+
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-public-frontend-local .`
+
+`docker run --name studio-ghibil-public-frontend-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-public-frontend-local`
+
 **Dockerizing Gateway Service**
 
 `docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-gateway-service-local .`
@@ -31,7 +43,20 @@ To promote improved organization and cater to our application's various environm
 
 `docker run --name studio-ghibil-enrollment-service-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-enrollment-local`
 
-## Setting up Docker for Development Local environment:
+## Setting up Docker for Development Dev environment:
+
+**Dockerizing Admin Frontend**
+
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-admin-frontend-dev .`
+
+`docker run --name studio-ghibil-admin-frontend-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-admin-frontend-dev`
+
+**Dockerizing Public Frontend**
+
+
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-public-frontend-dev .`
+
+`docker run --name studio-ghibil-public-frontend-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-public-frontend-dev`
 
 **Dockerizing Gateway Service**
 
@@ -63,6 +88,20 @@ To promote improved organization and cater to our application's various environm
 `docker run --name studio-ghibil-enrollment-service-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-enrollment-dev`
 
 ## Setting up Docker for Production environment:
+
+**Dockerizing Admin Frontend**
+
+
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-admin-frontend-pro .`
+
+`docker run --name studio-ghibil-admin-frontend-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-admin-frontend-pro`
+
+**Dockerizing Public Frontend**
+
+
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-public-frontend-pro .`
+
+`docker run --name studio-ghibil-public-frontend-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-public-frontend-pro`
 
 **Dockerizing Gateway Service**
 
