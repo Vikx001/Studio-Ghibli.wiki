@@ -1,76 +1,94 @@
+To promote improved organization and cater to our application's various environments (testing, production), the Dockerfile(s) have been categorized within a dedicated 'Dockerfiles' folder. This folder houses distinct Dockerfiles for local development (Dockerfile.Local) and development (Dockerfile.Dev), alongside the main Dockerfile.
 
-_Replace { ENVIRONMENT)VALUE }} and {{ PORT NO }} with required values._
+## Setting up Docker for Local environment:
 
-<u>It is always safe to use all our containers inside our own network for better communication.</u>
+**Dockerizing Gateway Service**
 
-To create a network, use this command:
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-gateway-service-local .`
 
-`docker network create studio-ghibil-network`
+`docker run --name studio-ghibil-gateway-service-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-course-service-local`
 
-***
-**Build Admin Frontend docker image and container**
-***
-`docker build --build-arg ENV={{ ENVIRONMENT)VALUE }} -t studio-ghibil-admin-frontend .`
+**Dockerizing Users Service**
 
-`docker run --name studio-ghibil-admin-frontend-container -d -p {{ PORT NO }}:80 studio-ghibil-admin-frontend`
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-users-service-local .`
 
-***
-**Build Public Frontend docker image and container**
-***
-`docker build --build-arg ENV={{ ENVIRONMENT)VALUE }} -t studio-ghibil-public-frontend .`
+`docker run --name studio-ghibil-users-service-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-users-local`
 
-`docker run --name studio-ghibil-public-frontend-container --network studio-ghibil-network -d -p {{ PORT NO }}:80 studio-ghibil-public-frontend`
+**Dockerizing Customers Service**
 
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-customers-service-local .`
 
-***
-**Build Gateway Microservice Docker image and container**
-***
-`docker build -t --build-arg ENV=dev studio-ghibil-gateway-service .`
+`docker run --name studio-ghibil-customers-service-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-customers-local`
 
-`docker run --name studio-ghibil-gateway-service-container --network studio-ghibil-network -d -p {{ PORT NO }}:8880 studio-ghibil-gateway-service`
+**Dockerizing Courses Service**
 
-***
-**Build User Microservice Docker image and container**
-***
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-courses-service-local .`
 
-`docker build --build-arg ENV={{ ENVIRONMENT)VALUE }} -t studio-ghibil-user-service .`
+`docker run --name studio-ghibil-courses-service-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-courses-local`
 
-`docker run --name studio-ghibil-user-service-container --network studio-ghibil-network -d -p {{ PORT NO }}:8881 studio-ghibil-user-service`
+**Dockerizing Enrollment Service**
+`docker build -f Dockerfiles/Dockerfile.Local -t studio-ghibil-enrollment-service-local .`
 
+`docker run --name studio-ghibil-enrollment-service-container-local --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-enrollment-local`
 
-***
-**Build Customer Microservice Docker image and container**
-***
-`docker build --build-arg ENV={{ ENVIRONMENT)VALUE }} -t studio-ghibil-customer-service .`
+## Setting up Docker for Development Local environment:
 
-`docker run --name studio-ghibil-customer-service-container --network studio-ghibil-network -d -p {{ PORT NO }}:8882 studio-ghibil-customer-service`
+**Dockerizing Gateway Service**
 
-***
-**Build Enrollment Microservice Docker image and container**
-***
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-gateway-service-dev .`
 
-`docker build --build-arg ENV={{ ENVIRONMENT)VALUE }} -t studio-ghibil-enrollment-service .`
+`docker run --name studio-ghibil-gateway-service-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-course-service-dev`
 
-`docker run --name studio-ghibil-enrollment-service-container --network studio-ghibil-network -d -p {{ PORT NO }}:8883 studio-ghibil-enrollment-service`
+**Dockerizing Users Service**
 
-***
-**Build Course Microservice Docker image and container**
-***
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-users-service-dev .`
 
-`docker build --build-arg ENV={{ ENVIRONMENT)VALUE }} -t studio-ghibil-course-service .`
+`docker run --name studio-ghibil-users-service-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-users-dev`
 
-`docker run --name studio-ghibil-course-service-container --network studio-ghibil-network -d -p {{ PORT NO }}:8884 studio-ghibil-course-service`
+**Dockerizing Customers Service**
 
-***
-**Build MySQL Database Docker image and container**
-***
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-customers-service-dev .`
 
-`docker build -t studio-ghibil-mysql .`
+`docker run --name studio-ghibil-customers-service-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-customers-dev`
 
-`docker run -d -p 3366:3306 --name studio-ghibil-mysql-container --network studio-ghibil-network studio-ghibil-mysql`
+**Dockerizing Courses Service**
 
-***
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-courses-service-dev .`
 
-Finally, bridge the network. To bridge, use this command:
+`docker run --name studio-ghibil-courses-service-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-courses-dev`
 
-`docker network create studio-ghibil-network -d bridge`
+**Dockerizing Enrollment Service**
+`docker build -f Dockerfiles/Dockerfile.Dev -t studio-ghibil-enrollment-service-dev .`
+
+`docker run --name studio-ghibil-enrollment-service-container-dev --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-enrollment-dev`
+
+## Setting up Docker for Production environment:
+
+**Dockerizing Gateway Service**
+
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-gateway-service-pro .`
+
+`docker run --name studio-ghibil-gateway-service-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8880 studio-ghibil-course-service-pro`
+
+**Dockerizing Users Service**
+
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-users-service-pro .`
+
+`docker run --name studio-ghibil-users-service-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-users-pro`
+
+**Dockerizing Customers Service**
+
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-customers-service-pro .`
+
+`docker run --name studio-ghibil-customers-service-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-customers-pro`
+
+**Dockerizing Courses Service**
+
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-courses-service-pro .`
+
+`docker run --name studio-ghibil-courses-service-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-courses-pro`
+
+**Dockerizing Enrollment Service**
+`docker build -f Dockerfiles/Dockerfile -t studio-ghibil-enrollment-service-pro .`
+
+`docker run --name studio-ghibil-enrollment-service-container-pro --network studio-ghibil-network -d -p {{DESIRED_PORT}}:8884 studio-ghibil-course-enrollment-pro`
