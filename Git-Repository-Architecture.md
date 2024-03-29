@@ -7,6 +7,6 @@ In light of our current project structure, which revolves around a single reposi
 
 3. **Frontend Folder**: This will hold the source code for both the admin and the user-facing frontend applications, allowing for a streamlined development process.
 
-An illustrative screenshot of the proposed folder structure has been provided for reference and clarity.
+4. **Docker Compose Folder**: This folder consists of yaml files which are used to define the services, networks, and volumes required for a multi-container Docker application.
 
 This structured approach is expected to enhance our project's maintainability and scalability by providing a clear and logical organization of our codebase and documentation.
